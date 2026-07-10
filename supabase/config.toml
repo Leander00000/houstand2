@@ -1,0 +1,10 @@
+project_id = "houstand2"
+
+[functions.verify-team-code]
+verify_jwt = true
+
+[functions.verify-admin-code]
+verify_jwt = true
+
+[functions.nevobo-sync]
+verify_jwt = true
